@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://contractfull.github.io/sitemap.xml
